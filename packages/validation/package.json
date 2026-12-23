@@ -1,0 +1,22 @@
+{
+  "name": "@tradeflux/validation",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./auth": "./src/auth.ts",
+    "./onboarding": "./src/onboarding.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "zod": "4.6.7",
+    "countries-list": "3.4.1"
+  },
+  "devDependencies": {
+    "@tradeflux/config": "workspace:*",
+    "typescript": "6.0.3"
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "extends": "@tradeflux/config/base.json",
+  "include": ["src"]
+}

@@ -1,0 +1,9 @@
+{
+  "extends": "@tradeflux/config/base.json",
+  "compilerOptions": {
+    "paths": {
+      "@tradeflux/ui/*": ["./src/*"]
+    }
+  },
+  "include": ["src"]
+}

@@ -1,0 +1,3 @@
+module.exports=[(()=>{"use strict";return[77879,a=>{let b=new URL(process.env.SITE_URL??"http://localhost:3000");a.s(["N",0,[{href:"#features",label:"Features"},{href:"#how-it-works",label:"How it works"},{href:"#about",label:"About"}],"Z",0,b])},43740,(a,b,c)=>{b.exports=a.r(18622)},85124,(a,b,c)=>{b.exports=a.r(43740).vendored["react-rsc"].ReactJsxRuntime},31097,(a,b,c)=>{b.exports=a.r(43740).vendored["react-rsc"].ReactServerDOMTurbopackServer}]})(),18622,(a,b,c)=>{b.exports=a.x("next/dist/compiled/next-server/app-page-turbo.runtime.prod.js",()=>require("next/dist/compiled/next-server/app-page-turbo.runtime.prod.js"))}];
+
+//# sourceMappingURL=%5Broot-of-the-server%5D__0kq53enwq19w0._.js.map

@@ -1,0 +1,73 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --navy: #0f172a;
+  --background: #f8fafc;
+  --foreground: #111827;
+  --card: #fff;
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --primary-foreground: #fff;
+  --link: #1d56d9;
+  --secondary: #eff5ff;
+  --secondary-foreground: #334155;
+  --muted: #f1f5f9;
+  --muted-foreground: #50617a;
+  --border: #e0e7f0;
+  --input: #94a3b8;
+  --teal: #0d9488;
+  --success: #15803d;
+  --warning: #b45309;
+  --destructive: #dc2626;
+  --radius: 10px;
+}
+
+.dark {
+  --navy: #f1f5ff;
+  --background: #080f20;
+  --foreground: #edf2ff;
+  --card: #101b30;
+  --primary: #245fdf;
+  --primary-hover: #1d4ed8;
+  --link: #91baff;
+  --secondary: #192e50;
+  --secondary-foreground: #d5e2f4;
+  --muted: #1d2b42;
+  --muted-foreground: #b0bfd5;
+  --border: #2b3a54;
+  --input: #637998;
+  --teal: #2dd4bf;
+  --success: #86efac;
+  --warning: #fbbf24;
+  --destructive: #fca5a5;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-navy: var(--navy);
+  --color-card: var(--card);
+  --color-card-foreground: var(--foreground);
+  --color-popover: var(--card);
+  --color-popover-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-link: var(--link);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--secondary);
+  --color-accent-foreground: var(--navy);
+  --color-teal: var(--teal);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--link);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 2px);
+}

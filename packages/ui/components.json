@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "style": "base-vega",
+  "rsc": true,
+  "tsx": true,
+  "tailwind": {
+    "config": "",
+    "css": "src/theme.css",
+    "baseColor": "slate",
+    "cssVariables": true,
+    "prefix": ""
+  },
+  "iconLibrary": "lucide",
+  "aliases": {
+    "components": "@tradeflux/ui/components",
+    "ui": "@tradeflux/ui/components",
+    "lib": "@tradeflux/ui/lib",
+    "utils": "@tradeflux/ui/lib/utils",
+    "hooks": "@tradeflux/ui/hooks"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "local-checks",
+  "private": true,
+  "dependencies": {
+    "playwright-core": "1.66.1",
+    "lighthouse": "13.9.1",
+    "shadcn": "4.24.1"
+  }
+}

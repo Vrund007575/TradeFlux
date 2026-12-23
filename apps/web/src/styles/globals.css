@@ -1,0 +1,94 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "@tradeflux/ui/theme.css";
+@source "../../../../packages/ui/src";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans), Arial, sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-padding-top: 1rem;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+  :where(a, button, input, [tabindex]):focus-visible {
+    outline: 3px solid var(--link);
+    outline-offset: 4px;
+  }
+  body:has(dialog[open]) {
+    overflow: hidden;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.hero {
+  background:
+    radial-gradient(ellipse 55% 85% at 82% 55%, #d6e7ff 0%, transparent 92%),
+    linear-gradient(112deg, #fff 3%, #f2f7ff);
+}
+.dark .hero {
+  background: radial-gradient(ellipse 55% 85% at 82% 55%, #122f57, transparent);
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, #5882c415 1px, transparent 1px),
+    linear-gradient(#5882c415 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(
+    ellipse 50% 65% at 79% 48%,
+    #000 40%,
+    transparent
+  );
+  pointer-events: none;
+}
+.trade-map::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    transparent,
+    #aac6ed 22%,
+    #acc9ef 75%,
+    transparent
+  );
+  mask: url("/continents.svg") center / contain no-repeat;
+}
+.dark .trade-map::before {
+  background: linear-gradient(
+    180deg,
+    transparent,
+    #436390 22%,
+    #436390 75%,
+    transparent
+  );
+}
+#preview:target {
+  outline: 3px solid var(--link);
+  outline-offset: 5px;
+}
